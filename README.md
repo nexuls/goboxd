@@ -42,8 +42,7 @@ No Go toolchain or system dependencies are required on the host. Everything runs
 ### Installation
 
 ```sh
-git clone https://github.com/ethicks-x/goboxd.git
-git checkout team/spaced
+git clone https://github.com/nexuls/goboxd.git
 cd goboxd
 make build
 ```
